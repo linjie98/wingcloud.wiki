@@ -29,8 +29,7 @@
  
 * Git--->Repository--->push，之后将会显示提交成功
 
- ![15]![Alt text](./15.png)
- 
+
 
 
 
