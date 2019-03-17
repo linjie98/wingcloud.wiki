@@ -14,4 +14,4 @@ Welcome to the wingcloud wiki!
 ## 贡献者
 `ash-ali <xulinjie0105@gmail.com>`
 
-`by:neverendneverstop <591967094@qq.com>`
+`neverendneverstop <591967094@qq.com>`
