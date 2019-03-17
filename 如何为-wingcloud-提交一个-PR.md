@@ -2,7 +2,7 @@
 首先你需要fork wingcloud到你自己的仓库中。
 
 ## 2.clone wingcloud
-其次你需要在你本地clone wingcloud，**注意**：你需要clone你自己的链接，比如：https://github.com/你的github用户。名/wingcloud.git
+其次你需要在你本地clone wingcloud，**注意**：你需要clone你自己的链接，比如：“https://github.com/你的github用户”。名/wingcloud.git
 
 ## 3.开发 wingcloud
 你需要将clone下来的代码按需修改。
