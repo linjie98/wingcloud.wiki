@@ -12,3 +12,5 @@
 
 ## 5.创建pull request
 在你自己的fork页点击new pull request，然后写清楚信息即可
+
+`by:ash-ali<xulinjie0105@gmail.com>`
